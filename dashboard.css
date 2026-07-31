@@ -1,0 +1,158 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background:radial-gradient(circle at top,#1b3f78 0%,#08152f 45%,#01040d 100%);
+
+    color:white;
+
+    font-family:Georgia,serif;
+
+    min-height:100vh;
+
+}
+
+.container{
+
+    width:90%;
+
+    max-width:800px;
+
+    margin:50px auto;
+
+    text-align:center;
+
+}
+
+h1{
+
+    font-size:3rem;
+
+    margin-bottom:15px;
+
+}
+
+.subtitle{
+
+    color:#dddddd;
+
+    font-size:1.2rem;
+
+    margin-bottom:50px;
+
+}
+#giftContainer{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:25px;
+    margin-top:40px;
+}
+
+.gift-card{
+
+    width:650px;
+    max-width:90%;
+
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(10px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:20px;
+
+    padding:40px;
+
+    text-align:center;
+
+    box-shadow:0 0 25px rgba(0,0,0,.3);
+
+}
+
+.gift-icon{
+
+    font-size:4rem;
+
+    margin-bottom:20px;
+
+}
+
+.gift-card h2{
+
+    font-size:2rem;
+
+    margin-bottom:15px;
+
+}
+
+.status{
+
+    color:#ffd1e8;
+
+    font-size:1.2rem;
+
+    margin-bottom:20px;
+
+}
+
+.message{
+
+    color:#dddddd;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+
+}
+
+.open-btn{
+
+    display:inline-block;
+
+    background:white;
+
+    color:#08152f;
+
+    text-decoration:none;
+
+    border:none;
+
+    padding:16px 36px;
+
+    border-radius:50px;
+
+    font-size:1.1rem;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.open-btn:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:
+        0 0 20px rgba(255,255,255,.8);
+
+}
+.countdown{
+
+    font-size:2rem;
+
+    font-weight:bold;
+
+    color:#ffffff;
+
+    margin-top:15px;
+
+    letter-spacing:2px;
+
+}
