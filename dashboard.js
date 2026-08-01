@@ -7,12 +7,13 @@ for (let i = 1; i <= 24; i++) {
     const card = document.createElement("div");
     card.className = "gift-card";
 
-    if (i <= 3) {
+    if (i <= 4 ) {
 let page = "";
 
 if (i === 1) page = "gift.html";
 if (i === 2) page = "gift2.html";
 if (i === 3) page = "gift3.html";
+if (i === 4) page = "gift4.html";
     card.innerHTML = `
         <div class="gift-icon">🎁</div>
 
